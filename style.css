@@ -1,0 +1,44 @@
+h1{
+    background-color: rgb(177, 125, 58);
+    color: black; font-style: normal;font-weight: bolder;
+    text-align: center;
+}
+nav{
+    text-align: center;
+    background-color: aliceblue;
+    columns: #2E8B57;  
+}
+h2{
+    color : rgb(13, 13, 154);
+    font-weight: bolder;
+    background-color: rgb(218, 155, 74);
+    font-size: xx-large;
+    text-align: center;
+}
+ul{
+    background-color: #1a8f4c;
+    color: white;
+    font-size: x-large;
+}
+
+div{
+    background-color: rgb(218, 119, 48);
+    font-size: x-large;
+    color: white;
+}
+footer{
+    text-align: center;
+    background-color: rgb(157, 141, 122);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+h3{
+    font-weight: bolder;
+    color: rgb(241, 245, 239);
+    font-size: x-large;
+    background-color: chocolate;
+}
+p{
+    background-color: rgb(16, 112, 112);
+    color: white;
+}
